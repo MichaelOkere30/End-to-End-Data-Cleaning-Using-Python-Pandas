@@ -59,5 +59,7 @@ A cleaned dataset with:
 ## Files
 - `Uncleaned_DS_jobs.csv` — raw input data
 - End-to-End Data Cleaning notebook — step-by-step pandas/regex cleaning pipeline
-- `Cleaned_DS_jobs.csv` — clean output data
+- `data_cleaning.py` — modular Python script version of the cleaning pipeline
+- `cleaned_ds_jobs.csv` — clean output data
+- `.gitignore` — excludes cache, environment, and IDE files from version control
 - `README.md` — this file
