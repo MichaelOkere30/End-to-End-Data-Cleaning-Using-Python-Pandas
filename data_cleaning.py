@@ -85,9 +85,9 @@ def clean_salary_estimate(df: pd.DataFrame) -> pd.DataFrame:
 
 
 def clean_rating(df: pd.DataFrame) -> pd.DataFrame:
-    """Replace placeholder -1 ratings with 0 and cast to float32."""
-    df["rating"] = df["rating"].apply(lambda x: 0 if x == -1 else x)
-    df["rating"] = df["rating"].astype("float32")
+    """Replace placeholder -1 ratings with UNKNOWN and cast to object."""
+    df["rating"] = df["rating"].apply(lambda x: 'UNKNOWN' if x == -1 else x)
+    df["rating"] = df["rating"].astype("object")
     return df
 
 
