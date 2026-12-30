@@ -34,8 +34,8 @@ This project cleans and standardizes a messy dataset of Data Science job listing
    - Created a new `average_salary_estimate` column (mean of min/max) and inserted it after `salary_estimate`
 
 6. **Cleaned `rating`**:
-   - Replaced placeholder `-1` values with `0`
-   - Cast to `float32`
+   - Replaced placeholder `-1` values with `UNKNOWN`
+   - Cast to `object`
 
 7. **Cleaned `company_name`**:
    - Removed embedded rating values appended via `\n` (e.g. `Healthfirst\n3.1` → `Healthfirst`)
